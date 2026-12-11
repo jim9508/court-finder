@@ -2037,7 +2037,7 @@
       }
     }
   ],
-  "error": "needs_login",
-  "error_detail": "Google 要求重新輸入帳號密碼",
-  "checked_at": "2026-12-11T10:20:42.342Z"
+  "error": "error",
+  "error_detail": "page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://p9arena.linkcourt.app/reserve\", waiting until \"domcontentloaded\"\n",
+  "checked_at": "2026-12-11T10:52:01.184Z"
 }
